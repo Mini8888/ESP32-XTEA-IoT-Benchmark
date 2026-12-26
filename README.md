@@ -17,8 +17,14 @@ Implementation and benchmarking of the **XTEA (eXtended Tiny Encryption Algorith
 | 64 | 26.81 | 2387.53 | 7.077 |
 | 128 | 53.40 | 2397.09 | 14.097 |
 
+## Benchmark Charts & Live Demo
+![Execution Time](XETA%20project/xtea_execution_time.png)
+![Throughput](XETA%20project/xtea_throughput.png)
+![Live Receiver Demo](live%20CMD%20receiver.py.jpg)
+
 ## Files Included
 - `sketch_dec12b.ino` — ESP32-S3 firmware for test-vector validation, benchmarking, and live encrypted DHT22 transmission.
 - `receiver.py` — Python serial receiver for test-vector cross-check and real-time packet decryption.
 - `plot_benchmarks.py` — Matplotlib script to generate execution time and throughput charts.
 - `xtea_execution_time.png` & `xtea_throughput.png` — Performance visualization charts.
+- 'live CMD receiver.py.jpg'_ Live recieving of data
